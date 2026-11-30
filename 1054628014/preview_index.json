@@ -1,7 +1,7 @@
 {
   "qq_number": "639058098",
   "group_number": "1054628014",
-  "updated_at": "2026-11-30T07:01:18+00:00",
+  "updated_at": "2026-11-30T07:01:24+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -597,6 +597,13 @@
       "thumb": "和の一隅雾色白穹廊脆.bdi_py_26_light_thumb.png",
       "full": "和の一隅雾色白穹廊脆.bdi_py_26_light_thumb.png",
       "file_id": "080ab7f5fcac3c44ef30b6beef10433a"
+    },
+    {
+      "name": "和の一隅雾色白穹廊脆",
+      "file": "和の一隅雾色白穹廊脆.bds",
+      "thumb": "和の一隅雾色白穹廊脆.bds_py_26_light_thumb.png",
+      "full": "和の一隅雾色白穹廊脆.bds_py_26_light_thumb.png",
+      "file_id": "0efe9684c57efe2bbbd88e7961fced2b"
     }
   ]
 }
