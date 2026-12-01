@@ -1,7 +1,7 @@
 {
   "qq_number": "639058098",
   "group_number": "1054628014",
-  "updated_at": "2026-12-01T16:31:57+00:00",
+  "updated_at": "2026-12-01T16:33:35+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -618,6 +618,13 @@
       "thumb": "和の独属于少女的虚妄版本二iOS27闷.bdi_py_26_light_thumb.png",
       "full": "和の独属于少女的虚妄版本二iOS27闷.bdi_py_26_light_thumb.png",
       "file_id": "378cb01e41dd103ceb59100d3d7e7a9b"
+    },
+    {
+      "name": "和の独属于少女的虚妄版本一闷单音",
+      "file": "和の独属于少女的虚妄版本一闷单音.bdi",
+      "thumb": "和の独属于少女的虚妄版本一闷单音.bdi_py_26_light_thumb.png",
+      "full": "和の独属于少女的虚妄版本一闷单音.bdi_py_26_light_thumb.png",
+      "file_id": "3b3e39a90205393ff4a176ff40185814"
     }
   ]
 }
