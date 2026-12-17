@@ -1,7 +1,7 @@
 {
   "qq_number": "639058098",
   "group_number": "1054628014",
-  "updated_at": "2026-12-17T13:18:01+00:00",
+  "updated_at": "2026-12-17T13:33:18+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -614,6 +614,13 @@
       "file": "和の纱裙下的半勺奶油梦27融脆.bdi",
       "thumb": "和の纱裙下的半勺奶油梦27融脆.bdi_py_26_light_thumb.png",
       "full": "和の纱裙下的半勺奶油梦27融脆.bdi_py_26_light_thumb.png"
+    },
+    {
+      "name": "和の纱裙下的半勺奶油梦脆",
+      "file": "和の纱裙下的半勺奶油梦脆.bds",
+      "thumb": "和の纱裙下的半勺奶油梦脆.bds_py_26_light_thumb.png",
+      "full": "和の纱裙下的半勺奶油梦脆.bds_py_26_light_thumb.png",
+      "file_id": "43aec8b445e3aa94e58e35b0088c8a8b"
     }
   ]
 }
