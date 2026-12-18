@@ -1,7 +1,7 @@
 {
   "qq_number": "639058098",
   "group_number": "1054628014",
-  "updated_at": "2026-12-18T03:08:12+00:00",
+  "updated_at": "2026-12-18T03:08:20+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -593,6 +593,13 @@
       "thumb": "和_飘出半段柏林呼吸27融闷.bdi_py_26_light_thumb.png",
       "full": "和_飘出半段柏林呼吸27融闷.bdi_py_26_light_thumb.png",
       "file_id": "9ddb8368f050439d09a5febdd932cfac"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "和_飘出半段柏林呼吸27融闷二.bdi",
+      "thumb": "和_飘出半段柏林呼吸27融闷二.bdi_py_26_light_thumb.png",
+      "full": "和_飘出半段柏林呼吸27融闷二.bdi_py_26_light_thumb.png",
+      "file_id": "f5bde1c0535623929b17d4e89b0c29e3"
     }
   ]
 }
