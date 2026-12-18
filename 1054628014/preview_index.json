@@ -1,7 +1,7 @@
 {
   "qq_number": "639058098",
   "group_number": "1054628014",
-  "updated_at": "2026-12-18T03:12:07+00:00",
+  "updated_at": "2026-12-18T03:12:17+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -628,6 +628,13 @@
       "thumb": "和_飘出半段柏林呼吸脆音二.bdi_py_26_light_thumb.png",
       "full": "和_飘出半段柏林呼吸脆音二.bdi_py_26_light_thumb.png",
       "file_id": "df162ed6be6d28ef047183e6f40ddb82"
+    },
+    {
+      "name": "和の飘出半段柏林呼吸闷音二",
+      "file": "和の飘出半段柏林呼吸闷音二.bds",
+      "thumb": "和の飘出半段柏林呼吸闷音二.bds_py_26_light_thumb.png",
+      "full": "和の飘出半段柏林呼吸闷音二.bds_py_26_light_thumb.png",
+      "file_id": "c367ec85d51baf0ea3f1ab1766927de6"
     }
   ]
 }
