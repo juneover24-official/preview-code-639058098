@@ -1,7 +1,7 @@
 {
   "qq_number": "639058098",
   "group_number": "1054628014",
-  "updated_at": "2026-12-25T07:25:18+00:00",
+  "updated_at": "2026-12-25T07:25:24+00:00",
   "skins": [
     {
       "name": "乐妍底包",
@@ -669,6 +669,12 @@
       "file": "和の奶油性叙事一.bds",
       "thumb": "和の奶油性叙事一.bds_py_26_light_thumb.png",
       "full": "和の奶油性叙事一.bds_py_26_light_thumb.png"
+    },
+    {
+      "name": "乐妍底包",
+      "file": "和の奶油性叙事二.bds",
+      "thumb": "和の奶油性叙事二.bds_py_26_light_thumb.png",
+      "full": "和の奶油性叙事二.bds_py_26_light_thumb.png"
     }
   ]
 }
